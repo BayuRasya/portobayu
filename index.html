@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html class="dark scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Bayu Rasya — DKV Portfolio</title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700;800;900&family=Space+Mono:wght@400;500;700&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <style>
+    @layer base {
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        overflow-y: auto;
+        scroll-behavior: smooth;
+      }
+      main > :first-child { margin-top: 0 !important; }
+      main > :last-child { margin-bottom: 0 !important; }
+    }
+    /* Custom sleek scrollbar for desktop mouse/touchpad scrolling */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #080d22;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2f334b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ff7a00;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container-lowest": "#080d22",
+            "surface-container": "#191e35",
+            "error": "#ffb4ab",
+            "on-secondary-fixed": "#2a1800",
+            "surface-tint": "#ffb68b",
+            "on-secondary": "#462b00",
+            "surface-container-high": "#242940",
+            "surface-container-low": "#151a31",
+            "on-tertiary": "#621100",
+            "primary-container": "#ff7a00",
+            "tertiary-fixed": "#ffdad2",
+            "inverse-on-surface": "#2a2f47",
+            "error-container": "#93000a",
+            "on-secondary-container": "#674100",
+            "on-surface": "#dde1ff",
+            "on-background": "#dde1ff",
+            "secondary": "#ffcb89",
+            "secondary-fixed": "#ffddb5",
+            "on-tertiary-fixed-variant": "#8a1d00",
+            "on-primary-fixed": "#321200",
+            "on-secondary-fixed-variant": "#643f00",
+            "surface-variant": "#2f334b",
+            "secondary-fixed-dim": "#ffb956",
+            "on-primary-container": "#5c2800",
+            "surface-dim": "#0d1228",
+            "inverse-primary": "#994700",
+            "outline": "#a78b7c",
+            "primary-fixed": "#ffdbc8",
+            "tertiary": "#ffb4a2",
+            "surface": "#0d1228",
+            "on-surface-variant": "#e0c0af",
+            "on-tertiary-container": "#6d1500",
+            "outline-variant": "#584235",
+            "tertiary-fixed-dim": "#ffb4a2",
+            "on-tertiary-fixed": "#3c0700",
+            "background": "#0d1228",
+            "surface-container-highest": "#2f334b",
+            "tertiary-container": "#ff7755",
+            "surface-bright": "#333850",
+            "secondary-container": "#fda600",
+            "on-primary": "#522300",
+            "inverse-surface": "#dde1ff",
+            "primary": "#ffb68b",
+            "on-primary-fixed-variant": "#753400",
+            "on-error": "#690005",
+            "on-error-container": "#ffdad6",
+            "primary-fixed-dim": "#ffb68b"
+          },
+          borderRadius: {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "9999px"
+          },
+          spacing: {
+            "space-sm": "0.5rem",
+            "gutter-lg": "2rem",
+            "margin": "2rem",
+            "space-lg": "1.5rem",
+            "gutter-sm": "1rem",
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "margin-desktop": "3.5rem",
+            "space-md": "1rem",
+            "margin-mobile": "1rem",
+            "gutter": "1.5rem"
+          },
+          fontFamily: {
+            "label-md": ["Space Mono", "monospace"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg-mobile": ["Space Grotesk", "sans-serif"],
+            "label-lg": ["Space Mono", "monospace"],
+            "headline-sm": ["Space Grotesk", "sans-serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "display-hero-mobile": ["Space Grotesk", "sans-serif"],
+            "display-hero": ["Space Grotesk", "sans-serif"],
+            "headline-lg": ["Space Grotesk", "sans-serif"],
+            "label-sm": ["Space Mono", "monospace"],
+            "headline-md": ["Space Grotesk", "sans-serif"]
+          },
+          fontSize: {
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "500" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.14em", "fontWeight": "700" }],
+            "headline-sm": ["18px", { "lineHeight": "26px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "0.06em", "fontWeight": "700" }],
+            "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "0.08em", "fontWeight": "700" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+            "label-sm": ["10px", { "lineHeight": "14px", "letterSpacing": "0.16em", "fontWeight": "500" }],
+            "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "0.04em", "fontWeight": "600" }]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-background font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container">
+
+  <!-- TOP FIXED HEADER -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.5)] border-b border-surface-container-highest/40">
+    <div class="h-20 w-full px-margin-mobile lg:px-margin-desktop flex items-center justify-between">
+      <div class="flex items-center gap-space-md">
+        <button id="scroll-top-btn" aria-label="Scroll to top" class="w-10 h-10 rounded-full bg-surface-container-high/80 flex items-center justify-center text-on-surface hover:text-primary hover:bg-surface-variant transition-all cursor-pointer shadow-[0_0_12px_rgba(255,182,139,0.2)] active:scale-95" type="button" title="Back to Top">
+          <span class="material-symbols-outlined text-[20px]">arrow_upward</span>
+        </button>
+        <div class="flex flex-col">
+          <span class="font-label-lg text-label-lg tracking-[0.24em] text-on-surface uppercase">DESAIN KOMUNIKASI VISUAL</span>
+          <span class="font-label-sm text-label-sm text-primary tracking-[0.16em] uppercase flex items-center gap-space-xs">
+            <span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>BAYU RASYA // ARCHIVE-OS
+          </span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-space-lg">
+        <!-- Interactive Category Navigation Tabs -->
+        <nav id="top-category-nav" class="hidden lg:flex items-center p-1 bg-surface-container-lowest/90 rounded-full border border-surface-container-highest/50">
+          <button data-category="all" class="nav-tab-btn whitespace-nowrap px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all cursor-pointer bg-primary-container text-on-primary-container font-bold shadow-[0_0_16px_rgba(255,122,0,0.4)]" type="button">ALL WORKS</button>
+          <button data-category="branding" class="nav-tab-btn whitespace-nowrap px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all cursor-pointer" type="button">BRANDING</button>
+          <button data-category="3d-design" class="nav-tab-btn whitespace-nowrap px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all cursor-pointer" type="button">3D DESIGN</button>
+          <button data-category="illustration" class="nav-tab-btn whitespace-nowrap px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all cursor-pointer" type="button">ILLUSTRATION</button>
+        </nav>
+
+        <!-- Quick Jump to Contact Button -->
+        <a href="#contact-collaboration" title="Jump to Contact" class="w-9 h-9 rounded-full bg-primary hover:bg-primary-container flex items-center justify-center transition-colors shadow-md cursor-pointer">
+          <span class="material-symbols-outlined text-on-primary text-[18px]">person</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN HERO & SHOWCASE SECTION -->
+  <div id="top-hero" class="w-full bg-background pt-24">
+    <div class="flex flex-col w-full relative overflow-hidden">
+      <!-- Ambient Background FX Layers -->
+      <div class="absolute inset-0 pointer-events-none z-0">
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_40%,rgba(255,122,0,0.14),transparent_55%),radial-gradient(circle_at_20%_80%,rgba(25,30,53,0.8),transparent_60%)]"></div>
+        <div class="absolute inset-0 opacity-[0.035] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+        <div class="absolute top-1/4 right-1/3 w-72 h-72 rounded-full bg-primary-container/10 blur-[90px] animate-pulse"></div>
+        <div class="absolute bottom-10 right-1/4 w-96 h-96 rounded-full bg-secondary-container/5 blur-[120px]"></div>
+        <div class="absolute top-20 left-10 w-64 h-64 rounded-full bg-surface-container-high/40 blur-[80px]"></div>
+      </div>
+
+      <!-- Top Tactical Telemetry Header Banner -->
+      <section class="relative z-10 w-full px-margin-mobile lg:px-margin-desktop pb-space-md flex flex-wrap items-center justify-between gap-space-md">
+        <div class="flex items-center gap-space-md">
+          <div class="flex items-center gap-space-xs bg-surface-container-low/90 backdrop-blur-md px-space-md py-1.5 rounded-full shadow-sm border border-surface-container-highest/40">
+            <span class="w-2 h-2 rounded-full bg-primary-container animate-ping"></span>
+            <span class="font-label-sm text-label-sm text-on-surface tracking-[0.2em] font-bold">XII DKV 1</span>
+          </div>
+          <div class="hidden sm:flex items-center gap-space-xs bg-surface-container-lowest/60 px-space-md py-1.5 rounded-full text-on-surface-variant border border-surface-container-highest/30">
+            <span class="material-symbols-outlined text-[14px] text-primary">my_location</span>
+            <span class="font-label-sm text-label-sm tracking-[0.16em]">SURABAYA HUB</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-space-lg">
+          <div class="hidden md:flex items-center gap-space-sm bg-surface-container-low/80 px-space-md py-1.5 rounded-full border border-surface-container-highest/30">
+            <div class="flex items-end gap-0.5 h-3.5 w-16">
+              <span class="w-1 bg-primary-container h-full animate-pulse rounded-full"></span>
+              <span class="w-1 bg-primary-container/80 h-2/3 rounded-full"></span>
+              <span class="w-1 bg-primary-container h-4/5 animate-pulse rounded-full"></span>
+              <span class="w-1 bg-primary-container/60 h-1/2 rounded-full"></span>
+              <span class="w-1 bg-primary-container h-full animate-bounce rounded-full"></span>
+              <span class="w-1 bg-secondary-container h-3/4 rounded-full"></span>
+            </div>
+          </div>
+          <div class="flex items-center gap-space-xs bg-surface-container-high/90 text-primary px-space-md py-1.5 rounded-full shadow-sm border border-surface-container-highest/40">
+            <span class="material-symbols-outlined text-[16px] text-secondary-container">verified</span>
+            <span class="font-label-sm text-label-sm tracking-[0.14em] uppercase font-bold text-on-surface">STATUS: SYNC 100%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Showcase Bento Grid: 2 Column Asymmetrical Tactical View -->
+      <section class="relative z-10 w-full px-margin-mobile lg:px-margin-desktop grid grid-cols-1 lg:grid-cols-12 gap-space-xl pb-space-xl items-center">
+        <!-- LEFT COLUMN: Identity, Bio, Telemetry Stats & 3-Column Portfolio Cards -->
+        <div class="lg:col-span-6 flex flex-col space-y-space-lg">
+          <!-- Primary Title Lockup -->
+          <div class="flex flex-col space-y-space-xs">
+            <div class="flex flex-wrap items-center gap-space-sm">
+              <span class="px-space-md py-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold tracking-[0.2em] shadow-md shadow-primary-container/30 uppercase">
+                [ SSR ] LEVEL 99
+              </span>
+              <span class="px-space-md py-1 rounded bg-surface-container-high font-label-sm text-label-sm text-secondary tracking-[0.18em] uppercase">
+                DKV SPEC // CREATIVE DIR
+              </span>
+              <span class="hidden sm:inline-block font-label-sm text-label-sm text-outline tracking-[0.2em]">
+                SYSTEM_ID: #00289-BR
+              </span>
+            </div>
+
+            <div class="relative mt-space-sm">
+              <h1 class="font-display-hero text-display-hero text-on-surface uppercase tracking-[0.04em] leading-none drop-shadow-[0_4px_24px_rgba(0,0,0,0.8)]">
+                BAYU
+              </h1>
+              <div class="flex items-center gap-space-md mt-1">
+                <h2 class="font-headline-lg text-headline-lg text-primary uppercase tracking-[0.22em] font-bold">
+                  RASYA
+                </h2>
+                <div class="h-1 flex-1 bg-gradient-to-r from-primary-container via-secondary-container to-transparent rounded-full opacity-60"></div>
+              </div>
+            </div>
+
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl pt-space-xs leading-relaxed">
+              Visual Communication Design (DKV) creator &amp; digital artist specializing in cinematic branding identity, 3D character worldbuilding, motion graphics, and high-impact immersive visual storytelling.
+            </p>
+          </div>
+
+          <!-- Tactical Stats Ribbon -->
+          <div class="grid grid-cols-3 gap-space-md bg-surface-container-low/75 backdrop-blur-xl p-space-md rounded-xl shadow-lg shadow-black/50 border border-surface-container-highest/40">
+            <div class="flex flex-col">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline-lg text-headline-lg text-on-surface font-bold">24</span>
+                <span class="font-headline-sm text-headline-sm text-primary-container font-bold">+</span>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant tracking-[0.16em] uppercase mt-1">
+                PROJECTS COMPLETED
+              </span>
+            </div>
+            <div class="flex flex-col pl-space-md border-l border-surface-container-highest/60">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline-lg text-headline-lg text-on-surface font-bold">03</span>
+                <span class="font-headline-sm text-headline-sm text-secondary-container font-bold">+</span>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant tracking-[0.16em] uppercase mt-1">
+                YEARS PRO EXP
+              </span>
+            </div>
+            <div class="flex flex-col pl-space-md border-l border-surface-container-highest/60">
+              <div class="flex items-baseline gap-1">
+                <span class="font-headline-lg text-headline-lg text-primary font-bold">100</span>
+                <span class="font-headline-sm text-headline-sm text-primary font-bold">%</span>
+              </div>
+              <span class="font-label-sm text-label-sm text-on-surface-variant tracking-[0.16em] uppercase mt-1">
+                CREATIVE SYNERGY
+              </span>
+            </div>
+          </div>
+
+          <!-- Bottom 3-Column Asymmetrical Portfolio Cards (Replaceable Images + Lightbox Preview) -->
+          <div id="work-cards-grid" class="grid grid-cols-1 md:grid-cols-[1.6fr_1fr_1fr] gap-3 mt-2">
+            <!-- Card 1 (Featured Larger) -->
+            <div data-work-cat="branding" class="work-card bg-surface-container-low/70 border border-surface-container-highest/60 hover:border-primary-container rounded-xl p-3 backdrop-blur-lg transition-all duration-300 relative group overflow-hidden flex flex-col justify-between shadow-md">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[10px] font-label-md tracking-wider text-primary flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>WORK // 01 — FEATURED
+                </span>
+                <span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-primary transition-colors">folder_open</span>
+              </div>
+              <div class="relative w-full h-36 rounded-lg overflow-hidden mb-2.5 bg-black/80">
+                <!-- GANTI GAMBAR KARYA 1 DI SRC BAWAH INI -->
+                <img alt="Cybernetic Rift Branding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" src="assets/nirmana-kuda.jpg"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+              </div>
+              <div class="flex items-center justify-between">
+                <div class="flex flex-col min-w-0 pr-1">
+                  <span class="text-xs font-bold text-on-surface tracking-wide uppercase truncate">CYBERNETIC RIFT</span>
+                  <span class="text-[10px] text-on-surface-variant font-label-sm tracking-wider truncate">BRANDING // IDENTITY</span>
+                </div>
+                <button data-title="CYBERNETIC RIFT" data-subtitle="BRANDING // VISUAL IDENTITY SYSTEM" data-desc="Complete visual brand system, custom geometric logotype, and dark-mode futuristic UI identity crafted for digital creative studios." data-img="assets/nirmana-kuda.jpg" class="open-work-modal px-2.5 py-1 bg-primary hover:bg-primary-container text-on-primary font-bold text-[10px] rounded uppercase tracking-wider flex items-center gap-1 transition-colors flex-shrink-0 cursor-pointer" type="button">
+                  VIEW <span class="material-symbols-outlined text-[12px]">arrow_forward</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Card 2 (3D Design) -->
+            <div data-work-cat="3d-design" data-title="MECH PROTO-01" data-subtitle="3D DESIGN // HARD-SURFACE MODELING" data-desc="High-poly 3D hard-surface helmet and mechanical rigging modeled, shaded, and rendered in Blender." data-img="assets/3d-mobil.jpg" class="work-card open-work-modal bg-surface-container-low/70 border border-surface-container-highest/60 hover:border-primary-container rounded-xl p-3 backdrop-blur-lg transition-all duration-300 relative group overflow-hidden flex flex-col justify-between shadow-md cursor-pointer">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[10px] font-label-md tracking-wider text-primary flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>WORK // 02
+                </span>
+                <span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-secondary transition-colors">view_in_ar</span>
+              </div>
+              <div class="relative w-full h-36 rounded-lg overflow-hidden mb-2.5 bg-black/80">
+                <!-- GANTI GAMBAR KARYA 2 DI SRC BAWAH INI -->
+                <img alt="Aether Helmet 3D Modeling" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" src="assets/3d-mobil.jpg"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+              </div>
+              <div class="flex flex-col">
+                <span class="text-xs font-bold text-on-surface tracking-wide uppercase truncate">MECH PROTO-01</span>
+                <span class="text-[10px] text-on-surface-variant font-label-sm tracking-wider truncate">3D DESIGN // RIG</span>
+              </div>
+            </div>
+
+            <!-- Card 3 (Illustration) -->
+            <div data-work-cat="illustration" data-title="NEO-YOKOHAMA" data-subtitle="ILLUSTRATION // CONCEPT ENVIRONMENT" data-desc="Digital environment illustration and atmospheric color key exploration blending neo-noir lighting with cyberpunk architecture." data-img="assets/3d-meja.jpg" class="work-card open-work-modal bg-surface-container-low/70 border border-surface-container-highest/60 hover:border-primary-container rounded-xl p-3 backdrop-blur-lg transition-all duration-300 relative group overflow-hidden flex flex-col justify-between shadow-md cursor-pointer">
+              <div class="flex items-center justify-between mb-2">
+                <span class="text-[10px] font-label-md tracking-wider text-primary flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>WORK // 03
+                </span>
+                <span class="material-symbols-outlined text-[16px] text-on-surface-variant group-hover:text-primary transition-colors">draw</span>
+              </div>
+              <div class="relative w-full h-36 rounded-lg overflow-hidden mb-2.5 bg-black/80">
+                <!-- GANTI GAMBAR KARYA 3 DI SRC BAWAH INI -->
+                <img alt="Neo-Yokohama Cyberpunk Illustration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100" src="assets/3d-meja.jpg"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent"></div>
+              </div>
+              <div class="flex flex-col">
+                <span class="text-xs font-bold text-on-surface tracking-wide uppercase truncate">NEO-YOKOHAMA</span>
+                <span class="text-[10px] text-on-surface-variant font-label-sm tracking-wider truncate">ILLUSTRATION // CONCEPT</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Transparent PNG Profile Cutout Hero & Interactive 3-Icon Contact Dock -->
+        <div class="lg:col-span-6 relative flex items-center justify-center h-full min-h-[480px]">
+          <!-- Halo Aura Ring Visual Behind Portrait -->
+          <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[340px] sm:w-[460px] lg:w-[500px] h-[340px] sm:h-[460px] lg:h-[500px] pointer-events-none flex items-center justify-center">
+            <div class="absolute inset-0 rounded-full border border-primary-container/20 border-dashed animate-[spin_40s_linear_infinite]"></div>
+            <div class="absolute inset-8 rounded-full border-2 border-secondary-container/30 border-t-primary-container border-b-transparent animate-[spin_25s_linear_infinite_reverse]"></div>
+            <div class="absolute inset-16 rounded-full bg-gradient-to-tr from-primary-container/10 via-transparent to-secondary-container/15 blur-2xl"></div>
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded bg-surface-container text-primary font-label-sm text-label-sm">
+              AZIMUTH 334°
+            </div>
+          </div>
+
+          <!-- Transparent PNG Profile Cutout Container (Ganti src dengan foto .png tanpa background) -->
+          <div class="relative z-20 w-full max-w-[440px] lg:max-w-[500px] flex items-end justify-center">
+            <img alt="Bayu Rasya PNG Profile Cutout" class="w-full h-auto max-h-[680px] object-contain object-bottom drop-shadow-[0_12px_45px_rgba(0,0,0,0.9)] filter contrast-[1.05]" src="assets/hero-bayu.png"/>
+            <div class="absolute -bottom-4 w-3/4 h-8 bg-black/80 blur-xl rounded-full pointer-events-none"></div>
+
+            <!-- Floating Profile Nameplate -->
+            <div class="hidden sm:flex absolute bottom-16 -left-2 bg-surface-container-lowest/85 backdrop-blur-md px-space-md py-1.5 rounded-lg shadow-lg border border-surface-container-highest/50 flex-col gap-0.5 z-30">
+              <span class="font-label-sm text-label-sm text-primary-container tracking-[0.2em] font-bold">PROFILE</span>
+              <span class="font-headline-sm text-headline-sm text-on-surface">BAYU RASYA // DKV</span>
+              <div class="flex items-center gap-1 mt-0.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary-container"></span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant">VISUAL DESIGNER</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Far-Right Floating 3-Icon Interactive Contact Dock -->
+          <div id="floating-contact-dock" class="absolute right-0 sm:right-2 lg:right-[-8px] top-1/2 -translate-y-1/2 z-30 flex flex-col items-center gap-3 bg-surface-container-lowest/85 backdrop-blur-xl p-2.5 rounded-2xl shadow-2xl border border-surface-container-highest/50">
+            <div class="flex flex-col items-center pb-1.5 border-b border-surface-container-high/60">
+              <span class="material-symbols-outlined text-[16px] text-primary">alternate_email</span>
+              <span class="font-label-sm text-label-sm text-on-surface-variant tracking-[0.2em] [writing-mode:vertical-rl] mt-1 uppercase font-bold">CONTACT</span>
+            </div>
+
+            <!-- 1. Instagram Button -->
+            <div class="relative group flex items-center justify-center">
+              <div class="absolute right-full mr-3 hidden md:flex items-center pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-200 z-50">
+                <div class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm font-bold shadow-lg shadow-primary-container/40 whitespace-nowrap tracking-wider flex items-center gap-1">
+                  <span>IG: @r4vsya</span><span class="material-symbols-outlined text-[14px]">open_in_new</span>
+                </div>
+              </div>
+              <a aria-label="Contact Instagram" class="dock-contact-btn w-11 h-11 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center shadow-lg shadow-primary-container/40 transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer" href="https://instagram.com/r4vsya" rel="noopener noreferrer" target="_blank">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+                </svg>
+              </a>
+            </div>
+
+            <!-- 2. WhatsApp Button -->
+            <div class="relative group flex items-center justify-center">
+              <div class="absolute right-full mr-3 hidden md:flex items-center pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-200 z-50">
+                <div class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm font-bold shadow-lg shadow-primary-container/40 whitespace-nowrap tracking-wider flex items-center gap-1">
+                  <span>WA: +62 852-3613-3152</span><span class="material-symbols-outlined text-[14px]">open_in_new</span>
+                </div>
+              </div>
+              <a aria-label="Contact WhatsApp" class="dock-contact-btn w-11 h-11 rounded-xl bg-surface-container text-on-surface hover:bg-primary-container hover:text-on-primary-container flex items-center justify-center shadow-lg transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer" href="https://wa.me/6285236133152" rel="noopener noreferrer" target="_blank">
+                <span class="material-symbols-outlined text-[20px]">chat</span>
+              </a>
+            </div>
+
+            <!-- 3. Email Button -->
+            <div class="relative group flex items-center justify-center">
+              <div class="absolute right-full mr-3 hidden md:flex items-center pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-200 z-50">
+                <div class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full font-label-sm text-label-sm font-bold shadow-lg shadow-primary-container/40 whitespace-nowrap tracking-wider flex items-center gap-1">
+                  <span>bayurasya01@gmail.com</span><span class="material-symbols-outlined text-[14px]">mail</span>
+                </div>
+              </div>
+              <a aria-label="Contact Email" class="dock-contact-btn w-11 h-11 rounded-xl bg-surface-container text-on-surface hover:bg-primary-container hover:text-on-primary-container flex items-center justify-center shadow-lg transition-all duration-300 hover:scale-110 active:scale-95 cursor-pointer" href="mailto:bayurasya01@gmail.com" rel="noopener noreferrer" target="_blank">
+                <span class="material-symbols-outlined text-[20px]">mail</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <!-- FULL-WIDTH CINEMATIC AUTO-SLIDING BANNER ("READY WHEN YOU ARE") -->
+  <section class="w-full h-[460px] md:h-[500px] relative overflow-hidden bg-[#080d22] border-t border-b border-[#2f334b]/40" id="cinematic-banner-carousel">
+    <div class="relative w-full h-full">
+      <!-- Slide 1 (Ganti gambar banner 1 di src) -->
+      <div class="banner-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100 z-10" data-slide="0">
+        <img alt="Banner Slide 1" class="w-full h-full object-cover object-center" src="assets/nirmana-bulan.jpg"/>
+      </div>
+      <!-- Slide 2 (Ganti gambar banner 2 di src) -->
+      <div class="banner-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0" data-slide="1">
+        <img alt="Banner Slide 2" class="w-full h-full object-cover object-center" src="assets/arsir.jpg"/>
+      </div>
+      <!-- Slide 3 (Ganti gambar banner 3 di src) -->
+      <div class="banner-slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 z-0" data-slide="2">
+        <img alt="Banner Slide 3" class="w-full h-full object-cover object-center" src="assets/nirmana-kuda.jpg"/>
+      </div>
+    </div>
+
+    <!-- Dramatic Gradient Vignette & Shadow Overlays -->
+    <div class="pointer-events-none absolute inset-0 z-20" style="background: linear-gradient(to bottom, rgba(8, 13, 34, 1) 0%, rgba(8, 13, 34, 0.35) 25%, rgba(8, 13, 34, 0.25) 50%, rgba(8, 13, 34, 0.45) 75%, rgba(8, 13, 34, 1) 100%);"></div>
+    <div class="pointer-events-none absolute inset-0 z-20" style="background: radial-gradient(ellipse at center, transparent 30%, rgba(8, 13, 34, 0.85) 100%);"></div>
+    <div class="pointer-events-none absolute inset-0 z-20 opacity-[0.04] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:32px_32px]"></div>
+
+    <!-- Centered Callout Headline -->
+    <div class="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-16 sm:px-20 md:px-24 pointer-events-none">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 mb-3 rounded-full bg-surface-container-lowest/80 border border-primary/40 backdrop-blur-md text-[10px] font-mono tracking-widest text-primary uppercase">
+        <span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>AVAILABLE FOR CREATIVE PROJECTS
+      </div>
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-black text-white tracking-[0.22em] uppercase font-headline-lg" style="text-shadow: rgba(0, 0, 0, 0.95) 0px 4px 28px, rgba(255, 122, 0, 0.45) 0px 0px 32px, rgba(0, 0, 0, 0.8) 0px 0px 60px;">
+        READY WHEN YOU ARE
+      </h2>
+      <p class="mt-3 text-xs md:text-sm font-mono tracking-[0.2em] text-on-surface-variant uppercase max-w-lg" style="text-shadow: rgba(0, 0, 0, 0.95) 0px 2px 12px;">
+        DKV // CINEMATIC 3D &amp; BRANDING IDENTITY
+      </p>
+    </div>
+
+    <!-- Manual Arrow Controls -->
+    <button aria-label="Previous Slide" class="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-full bg-surface-container-lowest/75 hover:bg-primary-container border border-surface-container-highest/60 text-on-surface hover:text-on-primary-container backdrop-blur-md flex items-center justify-center transition-all duration-200 hover:scale-110 active:scale-95 shadow-lg shadow-black/60 cursor-pointer" id="banner-prev-btn" type="button">
+      <span class="material-symbols-outlined text-[22px]">chevron_left</span>
+    </button>
+    <button aria-label="Next Slide" class="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-40 w-11 h-11 rounded-full bg-surface-container-lowest/75 hover:bg-primary-container border border-surface-container-highest/60 text-on-surface hover:text-on-primary-container backdrop-blur-md flex items-center justify-center transition-all duration-200 hover:scale-110 active:scale-95 shadow-lg shadow-black/60 cursor-pointer" id="banner-next-btn" type="button">
+      <span class="material-symbols-outlined text-[22px]">chevron_right</span>
+    </button>
+
+    <!-- Slide Indicator Pills -->
+    <div class="absolute bottom-5 left-1/2 -translate-x-1/2 z-40 flex items-center gap-2.5 px-3 py-1.5 rounded-full bg-surface-container-lowest/80 backdrop-blur-md border border-surface-container-highest/50">
+      <button aria-label="Go to Slide 1" class="banner-dot h-2 rounded-full transition-all duration-300 w-8 bg-[#ff7a00] shadow-[0_0_10px_rgba(255,122,0,0.8)] cursor-pointer" data-index="0" type="button"></button>
+      <button aria-label="Go to Slide 2" class="banner-dot h-2 rounded-full transition-all duration-300 hover:bg-on-surface-variant/60 w-3 bg-surface-variant cursor-pointer" data-index="1" type="button"></button>
+      <button aria-label="Go to Slide 3" class="banner-dot h-2 rounded-full transition-all duration-300 hover:bg-on-surface-variant/60 w-3 bg-surface-variant cursor-pointer" data-index="2" type="button"></button>
+    </div>
+  </section>
+
+  <!-- DEDICATED ITS INTERNSHIP PORTFOLIO SECTION (GAME CHARACTER-SELECT COVERFLOW) -->
+  <section class="w-full relative py-20 px-margin-mobile lg:px-margin-desktop bg-[#080d22] border-t border-[#151a31] overflow-hidden" id="its-internship-portfolio">
+    <div class="absolute inset-0 pointer-events-none z-0">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-primary-container/5 blur-[140px] rounded-full"></div>
+      <div class="absolute inset-0 opacity-[0.025] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:48px_48px]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-7xl mx-auto flex flex-col items-center">
+      <!-- Header -->
+      <div class="text-center flex flex-col items-center mb-10">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-primary-container/15 border border-primary-container/40 text-primary font-mono text-[11px] tracking-[0.2em] uppercase mb-3 shadow-[0_0_14px_rgba(255,122,0,0.2)]">
+          <span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+          <span>• INDUSTRIAL ARCHIVE // 02 — INSTITUT TEKNOLOGI SEPULUH NOPEMBER</span>
+        </div>
+        <h2 class="font-headline-lg text-3xl sm:text-4xl md:text-5xl font-bold text-white uppercase tracking-[0.15em] drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)]">
+          PORTFOLIO INTERNSHIP AT ITS
+        </h2>
+        <div class="flex flex-wrap items-center justify-center gap-3 mt-3">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-surface-container-high/70 text-[10px] font-mono tracking-widest text-secondary border border-surface-container-highest/60">
+            <span class="material-symbols-outlined text-[13px] text-primary">biotech</span>
+            <span>PRODES ITS // VISUAL &amp; PRODUCT DESIGN</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Poster Coverflow Showcase Area -->
+      <div class="relative w-full max-w-5xl h-[540px] flex items-center justify-center my-2">
+        <!-- Left Button -->
+        <button aria-label="Previous Portfolio Poster" class="absolute left-2 sm:left-6 md:left-12 z-30 w-12 h-12 rounded-full bg-surface-container-lowest/85 hover:bg-primary-container border border-primary/30 text-on-surface hover:text-on-primary-container backdrop-blur-lg flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 shadow-[0_0_20px_rgba(0,0,0,0.8)] cursor-pointer" id="its-prev-btn" type="button">
+          <span class="material-symbols-outlined text-[24px]">chevron_left</span>
+        </button>
+
+        <!-- Right Button -->
+        <button aria-label="Next Portfolio Poster" class="absolute right-2 sm:right-6 md:right-12 z-30 w-12 h-12 rounded-full bg-surface-container-lowest/85 hover:bg-primary-container border border-primary/30 text-on-surface hover:text-on-primary-container backdrop-blur-lg flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 shadow-[0_0_20px_rgba(0,0,0,0.8)] cursor-pointer" id="its-next-btn" type="button">
+          <span class="material-symbols-outlined text-[24px]">chevron_right</span>
+        </button>
+
+        <!-- Stacked Poster Roster (Ganti src gambar poster 1, 2, 3 di bawah ini) -->
+        <div class="relative w-full h-full flex items-center justify-center overflow-visible" id="its-cards-container">
+          <!-- Poster 1 -->
+          <div class="its-card absolute w-[300px] sm:w-[345px] md:w-[360px] h-[465px] sm:h-[505px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 ease-out border-2 border-[#ff7a00] shadow-[0_0_30px_rgba(255,122,0,0.35)]" data-card="0">
+            <img alt="ITS Internship Poster 1" class="w-full h-full object-cover object-center" src="assets/poster-1.jpg"/>
+            <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-[#080d22] via-[#080d22]/85 to-transparent backdrop-blur-sm border-t border-[#ff7a00]/30 flex items-center justify-between">
+              <span class="text-xs font-bold text-white tracking-wider uppercase">ITS PROJECT // 01</span>
+              <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-surface-container-high text-primary uppercase tracking-wider">POSTER_01</span>
+            </div>
+          </div>
+
+          <!-- Poster 2 -->
+          <div class="its-card absolute w-[300px] sm:w-[345px] md:w-[360px] h-[465px] sm:h-[505px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 ease-out border border-surface-container-highest/40" data-card="1">
+            <img alt="ITS Internship Poster 2" class="w-full h-full object-cover object-center" src="assets/poster-2.jpg"/>
+            <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-[#080d22] via-[#080d22]/85 to-transparent backdrop-blur-sm border-t border-[#ff7a00]/30 flex items-center justify-between">
+              <span class="text-xs font-bold text-white tracking-wider uppercase">ITS PROJECT // 02</span>
+              <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-surface-container-high text-primary uppercase tracking-wider">POSTER_02</span>
+            </div>
+          </div>
+
+          <!-- Poster 3 -->
+          <div class="its-card absolute w-[300px] sm:w-[345px] md:w-[360px] h-[465px] sm:h-[505px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 ease-out border border-surface-container-highest/40" data-card="2">
+            <img alt="ITS Internship Poster 3" class="w-full h-full object-cover object-center" src="assets/poster-3.jpg"/>
+            <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-[#080d22] via-[#080d22]/85 to-transparent backdrop-blur-sm border-t border-[#ff7a00]/30 flex items-center justify-between">
+              <span class="text-xs font-bold text-white tracking-wider uppercase">ITS PROJECT // 03</span>
+              <span class="text-[9px] font-mono px-2 py-0.5 rounded bg-surface-container-high text-primary uppercase tracking-wider">POSTER_03</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Indicator Dots -->
+      <div class="flex items-center gap-3 px-4 py-2 mt-4 rounded-full bg-surface-container-lowest/80 backdrop-blur-md border border-surface-container-highest/60">
+        <button aria-label="Select Poster 1" class="its-dot h-2 rounded-full transition-all duration-300 w-8 bg-[#ff7a00] shadow-[0_0_10px_rgba(255,122,0,0.8)] cursor-pointer" data-index="0" type="button"></button>
+        <button aria-label="Select Poster 2" class="its-dot h-2 rounded-full transition-all duration-300 hover:bg-on-surface-variant/60 w-3 bg-surface-variant cursor-pointer" data-index="1" type="button"></button>
+        <button aria-label="Select Poster 3" class="its-dot h-2 rounded-full transition-all duration-300 hover:bg-on-surface-variant/60 w-3 bg-surface-variant cursor-pointer" data-index="2" type="button"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT & COLLABORATION SECTION -->
+  <section class="w-full relative py-16 px-6 bg-[#080d22] border-t border-[#151a31] overflow-hidden" id="contact-collaboration">
+    <div class="absolute inset-0 pointer-events-none z-0">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-primary-container/5 blur-[120px] rounded-full"></div>
+      <div class="absolute inset-0 opacity-[0.025] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:40px_40px]"></div>
+    </div>
+
+    <div class="relative z-10 max-w-6xl mx-auto flex flex-col items-center">
+      <div class="text-center flex flex-col items-center mb-12">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-primary-container/15 border border-primary-container/40 text-primary font-mono text-[11px] tracking-[0.2em] uppercase mb-3 shadow-[0_0_14px_rgba(255,122,0,0.2)]">
+          <span class="w-1.5 h-1.5 rounded-full bg-primary-container animate-pulse"></span>
+          <span>• CONNECT // COLLABORATE</span>
+        </div>
+        <h2 class="font-headline-lg text-2xl md:text-3xl font-extrabold text-white uppercase tracking-[0.12em] drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)]">
+          GET IN TOUCH FOR FULL PORTFOLIO &amp; COLLABORATION
+        </h2>
+        <p class="mt-3 text-on-surface-variant text-sm md:text-base max-w-xl font-mono tracking-wide">
+          Available for creative projects, visual branding, 3D design, and inquiries.
+        </p>
+      </div>
+
+      <!-- 3-Column Interactive Contact Cards -->
+      <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- 1. WhatsApp Card -->
+        <a class="group relative bg-surface-container/80 backdrop-blur-xl border border-surface-container-highest/60 hover:border-primary-container rounded-2xl p-6 transition-all duration-300 hover:shadow-[0_0_25px_rgba(255,122,0,0.25)] flex flex-col justify-between overflow-hidden cursor-pointer" href="https://wa.me/6285236133152" rel="noopener noreferrer" target="_blank">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300 shadow-md">
+              <span class="material-symbols-outlined text-[24px]">chat</span>
+            </div>
+            <span class="font-mono text-[10px] tracking-widest text-primary px-2.5 py-0.5 rounded bg-surface-container-low border border-surface-container-highest/60">DIRECT LINK</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="text-xs uppercase tracking-widest text-on-surface-variant font-mono">WHATSAPP</span>
+            <span class="text-lg font-bold text-white group-hover:text-primary transition-colors tracking-wide">+62 852-3613-3152</span>
+          </div>
+          <div class="mt-5 pt-3 border-t border-surface-container-highest/40 flex items-center justify-between text-xs font-mono text-on-surface-variant group-hover:text-primary transition-colors">
+            <span class="tracking-wider uppercase">CHAT DIRECTLY</span>
+            <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+        </a>
+
+        <!-- 2. Instagram Card (@r4vsya) -->
+        <a class="group relative bg-surface-container/80 backdrop-blur-xl border border-surface-container-highest/60 hover:border-primary-container rounded-2xl p-6 transition-all duration-300 hover:shadow-[0_0_25px_rgba(255,122,0,0.25)] flex flex-col justify-between overflow-hidden cursor-pointer" href="https://instagram.com/r4vsya" rel="noopener noreferrer" target="_blank">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300 shadow-md">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+              </svg>
+            </div>
+            <span class="font-mono text-[10px] tracking-widest text-primary px-2.5 py-0.5 rounded bg-surface-container-low border border-surface-container-highest/60">FEED ARCHIVE</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="text-xs uppercase tracking-widest text-on-surface-variant font-mono">INSTAGRAM</span>
+            <span class="text-lg font-bold text-white group-hover:text-primary transition-colors tracking-wide">@r4vsya</span>
+          </div>
+          <div class="mt-5 pt-3 border-t border-surface-container-highest/40 flex items-center justify-between text-xs font-mono text-on-surface-variant group-hover:text-primary transition-colors">
+            <span class="tracking-wider uppercase">VIEW FEED</span>
+            <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+        </a>
+
+        <!-- 3. Email Card (bayurasya01@gmail.com) -->
+        <a class="group relative bg-surface-container/80 backdrop-blur-xl border border-surface-container-highest/60 hover:border-primary-container rounded-2xl p-6 transition-all duration-300 hover:shadow-[0_0_25px_rgba(255,122,0,0.25)] flex flex-col justify-between overflow-hidden cursor-pointer" href="mailto:bayurasya01@gmail.com" rel="noopener noreferrer" target="_blank">
+          <div class="flex items-center justify-between mb-4">
+            <div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-110 group-hover:bg-primary-container group-hover:text-on-primary-container transition-all duration-300 shadow-md">
+              <span class="material-symbols-outlined text-[24px]">mail</span>
+            </div>
+            <span class="font-mono text-[10px] tracking-widest text-primary px-2.5 py-0.5 rounded bg-surface-container-low border border-surface-container-highest/60">OFFICIAL INBOX</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <span class="text-xs uppercase tracking-widest text-on-surface-variant font-mono">DIRECT EMAIL</span>
+            <span class="text-lg font-bold text-white group-hover:text-primary transition-colors tracking-wide break-all">bayurasya01@gmail.com</span>
+          </div>
+          <div class="mt-5 pt-3 border-t border-surface-container-highest/40 flex items-center justify-between text-xs font-mono text-on-surface-variant group-hover:text-primary transition-colors">
+            <span class="tracking-wider uppercase">SEND INQUIRY</span>
+            <span class="material-symbols-outlined text-[16px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="w-full bg-[#080d22] border-t border-[#151a31] py-5 px-margin-mobile lg:px-margin-desktop">
+    <div class="w-full flex flex-col sm:flex-row items-center justify-between gap-2 font-mono text-[11px] text-on-surface-variant/70 tracking-[0.18em] uppercase">
+      <div class="flex items-center gap-2">
+        <span class="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
+        <span>BAYU RASYA PORTFOLIO ARCHIVE // ALL RIGHTS RESERVED</span>
+      </div>
+      <div class="flex items-center gap-4 text-on-surface-variant/60">
+        <span>DKV CREATIVE PORTFOLIO</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX PREVIEW MODAL FOR FEATURED WORKS -->
+  <div id="work-preview-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4">
+    <div class="relative w-full max-w-2xl bg-surface-container border border-primary-container/60 rounded-2xl overflow-hidden shadow-[0_0_50px_rgba(255,122,0,0.3)]">
+      <button id="close-work-modal" aria-label="Close Preview" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-surface-container-lowest/90 hover:bg-primary-container text-white hover:text-on-primary-container flex items-center justify-center transition-colors cursor-pointer" type="button">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+      <div class="w-full h-72 sm:h-80 bg-black">
+        <img id="modal-work-img" alt="Work Preview" class="w-full h-full object-cover" src=""/>
+      </div>
+      <div class="p-6 flex flex-col gap-2">
+        <span id="modal-work-subtitle" class="font-mono text-xs text-primary tracking-widest uppercase"></span>
+        <h3 id="modal-work-title" class="font-headline-lg text-2xl font-bold text-white uppercase tracking-wide"></h3>
+        <p id="modal-work-desc" class="text-sm text-on-surface-variant leading-relaxed mt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULL INTERACTIVE JAVASCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Scroll-to-Top Button
+      const scrollTopBtn = document.getElementById('scroll-top-btn');
+      if (scrollTopBtn) {
+        scrollTopBtn.addEventListener('click', () => {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      }
+
+      // 2. Top Navigation Category Tabs (Highlight & Filter Cards)
+      const navTabBtns = document.querySelectorAll('.nav-tab-btn');
+      const workCards = document.querySelectorAll('.work-card');
+      navTabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          navTabBtns.forEach(b => {
+            b.className = 'nav-tab-btn whitespace-nowrap px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all cursor-pointer';
+          });
+          btn.className = 'nav-tab-btn whitespace-nowrap px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all cursor-pointer bg-primary-container text-on-primary-container font-bold shadow-[0_0_16px_rgba(255,122,0,0.4)]';
+
+          const selectedCat = btn.getAttribute('data-category');
+          workCards.forEach(card => {
+            const cardCat = card.getAttribute('data-work-cat');
+            if (selectedCat === 'all' || cardCat === selectedCat) {
+              card.classList.remove('opacity-30', 'scale-95');
+              card.classList.add('opacity-100', 'scale-100', 'border-primary-container/60');
+            } else {
+              card.classList.remove('opacity-100', 'scale-100', 'border-primary-container/60');
+              card.classList.add('opacity-30', 'scale-95');
+            }
+          });
+        });
+      });
+
+      // 3. Floating Contact Dock Active Color State on Click
+      const dockBtns = document.querySelectorAll('.dock-contact-btn');
+      dockBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          dockBtns.forEach(b => {
+            b.classList.remove('bg-primary-container', 'text-on-primary-container', 'shadow-primary-container/40');
+            b.classList.add('bg-surface-container', 'text-on-surface');
+          });
+          btn.classList.remove('bg-surface-container', 'text-on-surface');
+          btn.classList.add('bg-primary-container', 'text-on-primary-container', 'shadow-primary-container/40');
+        });
+      });
+
+      // 4. Work Lightbox Modal (Open / Close / Backdrop Click / Esc Key)
+      const modal = document.getElementById('work-preview-modal');
+      const closeModalBtn = document.getElementById('close-work-modal');
+      const modalImg = document.getElementById('modal-work-img');
+      const modalTitle = document.getElementById('modal-work-title');
+      const modalSubtitle = document.getElementById('modal-work-subtitle');
+      const modalDesc = document.getElementById('modal-work-desc');
+
+      document.querySelectorAll('.open-work-modal').forEach(trigger => {
+        trigger.addEventListener('click', (e) => {
+          e.stopPropagation();
+          modalImg.src = trigger.getAttribute('data-img') || '';
+          modalTitle.textContent = trigger.getAttribute('data-title') || '';
+          modalSubtitle.textContent = trigger.getAttribute('data-subtitle') || '';
+          modalDesc.textContent = trigger.getAttribute('data-desc') || '';
+          modal.classList.remove('hidden');
+          modal.classList.add('flex');
+        });
+      });
+
+      function closeWorkModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+      if (closeModalBtn) closeModalBtn.addEventListener('click', closeWorkModal);
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeWorkModal();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') closeWorkModal();
+      });
+
+      // 5. Cinematic Auto-Slide Banner Controller
+      const banner = document.getElementById('cinematic-banner-carousel');
+      if (banner) {
+        const slides = banner.querySelectorAll('.banner-slide');
+        const dots = banner.querySelectorAll('.banner-dot');
+        const prevBtn = document.getElementById('banner-prev-btn');
+        const nextBtn = document.getElementById('banner-next-btn');
+
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+        let autoSlideInterval = null;
+
+        function renderSlide(index) {
+          currentSlide = (index + totalSlides) % totalSlides;
+          slides.forEach((slide, i) => {
+            if (i === currentSlide) {
+              slide.classList.remove('opacity-0', 'z-0');
+              slide.classList.add('opacity-100', 'z-10');
+            } else {
+              slide.classList.remove('opacity-100', 'z-10');
+              slide.classList.add('opacity-0', 'z-0');
+            }
+          });
+
+          dots.forEach((dot, i) => {
+            if (i === currentSlide) {
+              dot.classList.remove('w-3', 'bg-surface-variant');
+              dot.classList.add('w-8', 'bg-[#ff7a00]', 'shadow-[0_0_10px_rgba(255,122,0,0.8)]');
+            } else {
+              dot.classList.remove('w-8', 'bg-[#ff7a00]', 'shadow-[0_0_10px_rgba(255,122,0,0.8)]');
+              dot.classList.add('w-3', 'bg-surface-variant');
+            }
+          });
+        }
+
+        function nextSlide() { renderSlide(currentSlide + 1); }
+        function prevSlide() { renderSlide(currentSlide - 1); }
+        function startTimer() {
+          if (!autoSlideInterval) autoSlideInterval = setInterval(nextSlide, 4000);
+        }
+        function stopTimer() {
+          if (autoSlideInterval) {
+            clearInterval(autoSlideInterval);
+            autoSlideInterval = null;
+          }
+        }
+
+        if (nextBtn) nextBtn.addEventListener('click', () => { nextSlide(); stopTimer(); startTimer(); });
+        if (prevBtn) prevBtn.addEventListener('click', () => { prevSlide(); stopTimer(); startTimer(); });
+        dots.forEach(dot => {
+          dot.addEventListener('click', () => {
+            const idx = parseInt(dot.getAttribute('data-index'), 10);
+            renderSlide(idx);
+            stopTimer();
+            startTimer();
+          });
+        });
+
+        banner.addEventListener('mouseenter', stopTimer);
+        banner.addEventListener('mouseleave', startTimer);
+        startTimer();
+      }
+
+      // 6. ITS Internship Poster Coverflow Controller (Click, Arrows, Dots & Touchpad/Swipe)
+      const cards = document.querySelectorAll('.its-card');
+      const itsDots = document.querySelectorAll('.its-dot');
+      const itsPrevBtn = document.getElementById('its-prev-btn');
+      const itsNextBtn = document.getElementById('its-next-btn');
+      const itsContainer = document.getElementById('its-cards-container');
+
+      if (cards.length) {
+        let activeIndex = 0;
+        const totalCards = cards.length;
+
+        function updateCoverflow() {
+          cards.forEach((card) => {
+            const index = parseInt(card.getAttribute('data-card'), 10);
+            let diff = (index - activeIndex + totalCards) % totalCards;
+            if (diff === totalCards - 1) diff = -1;
+
+            if (diff === 0) {
+              card.style.transform = 'translateX(0) scale(1)';
+              card.style.zIndex = '20';
+              card.style.opacity = '1';
+              card.style.filter = 'brightness(1) contrast(1.05)';
+              card.className = 'its-card absolute w-[300px] sm:w-[345px] md:w-[360px] h-[465px] sm:h-[505px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 ease-out border-2 border-[#ff7a00] shadow-[0_0_30px_rgba(255,122,0,0.35)]';
+            } else if (diff === -1) {
+              card.style.transform = 'translateX(-62%) scale(0.86)';
+              card.style.zIndex = '10';
+              card.style.opacity = '0.4';
+              card.style.filter = 'brightness(0.55) blur(1.5px)';
+              card.className = 'its-card absolute w-[300px] sm:w-[345px] md:w-[360px] h-[465px] sm:h-[505px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 ease-out border border-surface-container-highest/40 hover:opacity-75';
+            } else if (diff === 1) {
+              card.style.transform = 'translateX(62%) scale(0.86)';
+              card.style.zIndex = '10';
+              card.style.opacity = '0.4';
+              card.style.filter = 'brightness(0.55) blur(1.5px)';
+              card.className = 'its-card absolute w-[300px] sm:w-[345px] md:w-[360px] h-[465px] sm:h-[505px] rounded-2xl overflow-hidden cursor-pointer transition-all duration-500 ease-out border border-surface-container-highest/40 hover:opacity-75';
+            }
+          });
+
+          itsDots.forEach((dot, i) => {
+            if (i === activeIndex) {
+              dot.classList.remove('w-3', 'bg-surface-variant');
+              dot.classList.add('w-8', 'bg-[#ff7a00]', 'shadow-[0_0_10px_rgba(255,122,0,0.8)]');
+            } else {
+              dot.classList.remove('w-8', 'bg-[#ff7a00]', 'shadow-[0_0_10px_rgba(255,122,0,0.8)]');
+              dot.classList.add('w-3', 'bg-surface-variant');
+            }
+          });
+        }
+
+        function setSlide(newIndex) {
+          activeIndex = (newIndex + totalCards) % totalCards;
+          updateCoverflow();
+        }
+
+        if (itsNextBtn) itsNextBtn.addEventListener('click', () => setSlide(activeIndex + 1));
+        if (itsPrevBtn) itsPrevBtn.addEventListener('click', () => setSlide(activeIndex - 1));
+
+        cards.forEach((card) => {
+          card.addEventListener('click', () => {
+            const cardIndex = parseInt(card.getAttribute('data-card'), 10);
+            setSlide(cardIndex);
+          });
+        });
+
+        itsDots.forEach((dot) => {
+          dot.addEventListener('click', () => {
+            const idx = parseInt(dot.getAttribute('data-index'), 10);
+            setSlide(idx);
+          });
+        });
+
+        // Support horizontal two-finger touchpad swipe on ITS coverflow
+        let wheelCooldown = false;
+        if (itsContainer) {
+          itsContainer.addEventListener('wheel', (e) => {
+            if (Math.abs(e.deltaX) > 25 && !wheelCooldown) {
+              e.preventDefault();
+              wheelCooldown = true;
+              if (e.deltaX > 0) setSlide(activeIndex + 1);
+              else setSlide(activeIndex - 1);
+              setTimeout(() => { wheelCooldown = false; }, 450);
+            }
+          }, { passive: false });
+        }
+
+        updateCoverflow();
+      }
+    });
+  </script>
+</body>
+</html>
